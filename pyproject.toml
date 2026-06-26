@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "model-scoring-and-drift-api"
+version = "0.1.0"
+description = "Deploying Evidently for Model scoring and Drift detection with FastAPI"
+authors = [{name = "Idris"}]
+requires-python = ">=3.14"
+
+
+[tool.pytest.ini_options]
+pythonpath = "."
+
+[tool.flake8]
+max-line-length = 79
+exclude = [".venv", "build/lib", ".git", "__pycache__", "model", ".pytest_cache"]
