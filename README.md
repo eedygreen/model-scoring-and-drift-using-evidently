@@ -23,17 +23,17 @@ We will be using the [UCI Bike Sharing Dataset](https://archive.ics.uci.edu/ml/d
 1. Ensure that you have a Github and Heroku account.
 2. Clone this repository - 
 ```bash
-git clone https://github.com/udacity/cd0583-model-scoring-and-drift-using-evidently.git
+git clone https://github.com/eedygreen/model-scoring-and-drift-using-evidently.git
 ```
 
 **Repository Structure**
 
 ![Directory Tree](./images/tree.png)
-- `static` folder: contains the .html files generated in Heroku.
-- `Procfile`: to get the necessary commands working in Heroku.
+- `static` folder: contains the .html files generated in Render.
+- `render.yaml`: to get the necessary commands working in Render.
 - `main.py`: Python file containing the code to train the model and check the drift.
-- `requirements.txt`: contains the libraries to be installed in Heroku
-- `runtime.txt`: contains the python runtime to be installed in Heroku
+- `requirements.txt`: contains the libraries to be installed in Render
+
 
 The `main.py` file works on monitoring bike demand data. It involves the following steps:
 1. Read the data into a pandas dataframe.
@@ -79,7 +79,7 @@ Follow the steps mentioned below:
 2. Choose a unique **App name**, leave region as **United States**, and click on **Create App**.
     ![Create app](./images/heroku_create_app.png)
 3. In the **Deployment method** section, select **Github - Connect to GitHub**. In the **Connect to GitHub** section, search and connect to your repository.
-    >Note: This should be the forked repository, and NOT the original Udacity repository for this tutorial.
+    >Note: This should be the forked repository, and NOT the original  repository.
 
     ![Connect to Github](./images/heroku_connect_to_github.png)
 4. In the **Automatic deploys** section, select **main** as the branch you want to deploy (unless you have created some other branch), and click on **Enable Automatic Deploys**. Finally, click on **Deploy Branch**.
